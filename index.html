@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone - Registro y Contacto</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>SportZone</h1>
+        <p>Conectate con otros deportistas, descubrí eventos y mejorá tu rendimiento.</p>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Registro de Deportista</h2>
+
+        <form action="https://submit-form.com/v6Ijpysnh" method="post">
+
+            <fieldset>
+                <legend>Información Personal</legend>
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo"
+                    autocomplete="name" minlength="3" required>
+                <br><br>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" autocomplete="email"
+                    required>
+                <br><br>
+
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres"
+                    autocomplete="new-password" minlength="8" required>
+                <br><br>
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="13" max="120" required>
+                <br><br>
+
+                <label for="fechaNacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Perfil Deportivo</legend>
+
+                <label for="usuario">Nombre de usuario:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Entre 5 y 12 caracteres"
+                    pattern="[A-Za-z0-9]{5,12}" minlength="5" maxlength="12" required>
+                <br><br>
+
+                <label for="pais">País:</label>
+                <select id="pais" name="pais" required>
+                    <option value="">Seleccione un país</option>
+                    <option>Argentina</option>
+                    <option>Chile</option>
+                    <option>Uruguay</option>
+                    <option>Brasil</option>
+                    <option>Paraguay</option>
+                    <option>España</option>
+                    <option>México</option>
+                </select>
+                <br><br>
+
+                <label for="ciudad">Ciudad de residencia:</label>
+                <input type="text" id="ciudad" name="ciudad" list="ciudades"
+                    placeholder="Escriba o seleccione una ciudad" required>
+
+                <datalist id="ciudades">
+                    <option value="Buenos Aires">
+                    <option value="Córdoba">
+                    <option value="Rosario">
+                    <option value="Mendoza">
+                    <option value="Mar del Plata">
+                    <option value="Santiago">
+                    <option value="Montevideo">
+                </datalist>
+
+                <br><br>
+
+                <label for="deporte">Deporte principal:</label>
+                <select id="deporte" name="deporte" required>
+                    <option value="">Seleccione un deporte</option>
+                    <option>Fútbol</option>
+                    <option>Básquet</option>
+                    <option>Tenis</option>
+                    <option>Vóley</option>
+                    <option>Natación</option>
+                    <option>Atletismo</option>
+                    <option>Hockey</option>
+                </select>
+
+                <br><br>
+
+                <p>Género:</p>
+
+                <input type="radio" id="masculino" name="genero" value="Masculino" required>
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" id="femenino" name="genero" value="Femenino">
+                <label for="femenino">Femenino</label>
+
+                <input type="radio" id="otro" name="genero" value="Otro">
+                <label for="otro">Otro</label>
+
+                <br><br>
+
+                <p>Áreas de interés:</p>
+
+                <input type="checkbox" id="entrenamiento" name="intereses" value="Entrenamiento">
+                <label for="entrenamiento">Entrenamiento</label>
+
+                <input type="checkbox" id="competencias" name="intereses" value="Competencias">
+                <label for="competencias">Competencias</label>
+
+                <input type="checkbox" id="nutricion" name="intereses" value="Nutrición">
+                <label for="nutricion">Nutrición</label>
+
+                <input type="checkbox" id="fitness" name="intereses" value="Fitness">
+                <label for="fitness">Fitness</label>
+
+                <input type="checkbox" id="recreativo" name="intereses" value="Deporte Recreativo">
+                <label for="recreativo">Deporte Recreativo</label>
+
+                <br><br>
+
+                <label for="bio">Contanos sobre tu experiencia deportiva:</label>
+                <br>
+                <textarea id="bio" name="biografia" rows="5" cols="40" maxlength="250"
+                    placeholder="¿Qué deporte practicás? ¿Participás en torneos o entrenamientos?"></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Registrarse</button>
+
+        </form>
+    </section>
+
+    <br>
+
+    <section>
+        <h2>Contacto y Soporte Deportivo</h2>
+
+        <form action="https://formspree.io/f/TU_ENDPOINT" method="POST">
+
+            <label for="contactoNombre">Nombre:</label>
+            <input type="text" id="contactoNombre" name="contactoNombre" required>
+            <br><br>
+
+            <label for="contactoEmail">Correo electrónico:</label>
+            <input type="email" id="contactoEmail" name="contactoEmail" required>
+            <br><br>
+
+            <label for="motivo">Motivo de contacto:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="">Seleccione una opción</option>
+                <option>Inscripción a eventos</option>
+                <option>Consulta sobre entrenamientos</option>
+                <option>Información sobre competencias</option>
+                <option>Sugerencia</option>
+                <option>Reportar un problema</option>
+            </select>
+
+            <br><br>
+
+            <label for="mensaje">Mensaje:</label>
+            <br>
+            <textarea id="mensaje" name="mensaje" rows="6" cols="40" placeholder="Escriba aquí su consulta"
+                required></textarea>
+
+            <br><br>
+
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Acepto los términos y condiciones</label>
+
+            <br><br>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+    </section>
+
+</body>
+
+</html>
